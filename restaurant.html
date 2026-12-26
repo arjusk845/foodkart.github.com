@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Restaurant Onboarding — FoodKart</title><link rel="stylesheet" href="partner.css">
+</head><body>
+<header><a href="index.html">← Back to FoodKart</a><b>Restaurant Partner Onboarding</b><span id="headerStatus"></span></header>
+<main>
+ <section id="otpScreen" class="card otp-card"><div class="brand">🍽️</div><h1>Partner with FoodKart</h1><p>Verify your mobile number to start your restaurant application.</p>
+ <label>Mobile number</label><div class="phone"><span>+91</span><input id="otpPhone" type="tel" inputmode="numeric" maxlength="10" placeholder="10-digit mobile"></div>
+ <button class="primary" onclick="sendRestaurantOtp()">Send OTP</button>
+ <div id="otpBox" class="hidden"><label>Enter 6-digit OTP</label><input id="otpCode" inputmode="numeric" maxlength="6" placeholder="••••••">
+ <button class="primary" onclick="verifyRestaurantOtp()">Verify & Continue</button></div><p id="otpMessage" class="message"></p></section>
+ <section id="onboarding" class="hidden">
+  <div class="progress"><div id="progressBar"></div></div><div id="stepLabels"></div>
+  <form id="restaurantForm" onsubmit="event.preventDefault();">
+   <div class="step" data-step="1"><h2>Owner information</h2><div class="grid">
+    <div><label>Owner full name *</label><input name="ownerName" required></div><div><label>Mobile number *</label><input name="phone" id="restaurantPhone" readonly></div>
+    <div><label>Email address *</label><input name="email" type="email" required></div><div><label>Emergency contact *</label><input name="emergencyPhone" inputmode="numeric" maxlength="10" required></div>
+    <div><label>Owner ID type *</label><select name="ownerIdType" required><option>PAN Card</option><option>Aadhaar</option><option>Passport</option><option>Voter ID</option></select></div>
+    <div><label>Owner ID number *</label><input name="ownerIdNumber" required></div>
+    <div class="wide"><label>Owner ID / selfie documents</label><input type="file" accept="image/*,.pdf" multiple onchange="readDocuments(this,'ownerDocuments')"></div></div></div>
+   <div class="step hidden" data-step="2"><h2>Restaurant information</h2><div class="grid">
+    <div><label>Restaurant name *</label><input name="restaurantName" required></div><div><label>Brand / display name *</label><input name="brandName" required></div>
+    <div><label>Cuisine type *</label><input name="cuisine" placeholder="Bengali, Chinese, Multi-cuisine" required></div><div><label>Restaurant type *</label><select name="restaurantType" required><option>Restaurant</option><option>Cloud Kitchen</option><option>Cafe</option><option>Bakery</option><option>Food Truck</option></select></div>
+    <div><label>Average preparation time *</label><input name="prepTime" placeholder="e.g. 30–40 min" required></div><div><label>Average price for two *</label><input name="avgPrice" type="number" required></div>
+    <div class="wide"><label>About the restaurant *</label><textarea name="description" required></textarea></div>
+    <div class="wide"><label>Restaurant photos (logo, exterior, interior)</label><input type="file" accept="image/*" multiple onchange="readDocuments(this,'restaurantPhotos')"></div></div></div>
+   <div class="step hidden" data-step="3"><h2>Location & service area</h2><div class="grid">
+    <div class="wide"><label>Complete restaurant address *</label><textarea name="address" required></textarea></div><div><label>City *</label><input name="city" required></div><div><label>State *</label><input name="state" required></div>
+    <div><label>PIN code *</label><input name="pin" inputmode="numeric" maxlength="6" required></div><div><label>Landmark</label><input name="landmark"></div>
+    <div><label>Service zone *</label><select name="zone" required><option>Central Zone</option><option>North Zone</option><option>South Zone</option><option>East Zone</option><option>West Zone</option></select></div>
+    <div><label>Delivery radius (km) *</label><input name="deliveryRadius" type="number" min="1" max="50" required></div></div></div>
+   <div class="step hidden" data-step="4"><h2>Legal & tax documents</h2><div class="grid">
+    <div><label>FSSAI licence number *</label><input name="fssaiNumber" required></div><div><label>FSSAI expiry date *</label><input name="fssaiExpiry" type="date" required></div>
+    <div><label>FSSAI document *</label><input type="file" accept="image/*,.pdf" onchange="readOne(this,'fssaiDocument')"></div>
+    <div><label>GST number</label><input name="gstNumber"></div><div><label>GST document</label><input type="file" accept="image/*,.pdf" onchange="readOne(this,'gstDocument')"></div>
+    <div><label>Shop / establishment proof *</label><input type="file" accept="image/*,.pdf" onchange="readOne(this,'shopProof')"></div></div><p class="notice">Documents are restricted to authorized verification staff.</p></div>
+   <div class="step hidden" data-step="5"><h2>Bank & settlement</h2><div class="grid">
+    <div><label>Account holder name *</label><input name="accountHolder" required></div><div><label>Bank name *</label><input name="bankName" required></div>
+    <div><label>Account number *</label><input name="accountNumber" inputmode="numeric" required></div><div><label>Confirm account number *</label><input name="confirmAccount" inputmode="numeric" required></div>
+    <div><label>IFSC code *</label><input name="ifsc" maxlength="11" required></div><div><label>UPI ID</label><input name="upi"></div>
+    <div class="wide"><label>Cancelled cheque / bank proof *</label><input type="file" accept="image/*,.pdf" onchange="readOne(this,'bankProof')"></div></div></div>
+   <div class="step hidden" data-step="6"><h2>Menu & operations</h2><div class="grid">
+    <div><label>Opening time *</label><input name="openTime" type="time" required></div><div><label>Closing time *</label><input name="closeTime" type="time" required></div>
+    <div><label>Operating days *</label><input name="operatingDays" placeholder="Mon–Sun" required></div><div><label>Commission agreement</label><select name="commission"><option>Standard commission</option><option>Custom negotiation</option></select></div>
+    <div class="wide"><label>Menu / item list *</label><textarea name="menu" placeholder="Item names, categories, prices, veg/non-veg, availability…" required></textarea></div>
+    <div class="wide"><label>Menu / price list document</label><input type="file" accept="image/*,.pdf" onchange="readOne(this,'menuDocument')"></div></div></div>
+   <div class="step hidden" data-step="7"><h2>Final review & consent</h2><div id="reviewSummary"></div>
+    <label class="check"><input name="terms" type="checkbox" required> I accept the Terms & Conditions and Privacy Policy.</label>
+    <label class="check"><input name="consent" type="checkbox" required> I consent to verification of my restaurant and submitted documents.</label></div>
+   <div class="actions"><button type="button" class="secondary" onclick="previousStep()">Back</button><button type="button" class="secondary" onclick="saveDraft()">Save draft</button><button type="button" id="nextBtn" class="primary" onclick="nextStep()">Continue</button></div>
+  </form>
+ </section>
+ <section id="statusScreen" class="card hidden"><h1>Application status</h1><div id="statusContent"></div><button class="secondary" onclick="showOnboarding()">Open application</button></section>
+</main><div id="toast"></div><script src="restaurant.js"></script></body></html>

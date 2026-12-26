@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Super Admin — FoodKart</title><link rel="stylesheet" href="super-admin.css">
+</head><body>
+<div id="loginScreen" class="login-screen"><div class="login-card">
+ <div class="login-brand">⚡</div><h1>FoodKart Super Admin</h1><p>Secure control center</p>
+ <label>Admin PIN</label><input id="adminPin" type="password" inputmode="numeric" placeholder="••••">
+ <div id="setupPin" style="display:none"><label>Confirm new PIN</label><input id="adminPin2" type="password" inputmode="numeric" placeholder="••••"></div>
+ <button class="primary" onclick="adminLogin()">Enter control center</button><div id="loginError" class="error"></div>
+</div></div>
+<div id="adminShell" class="shell" style="display:none">
+ <aside id="sidebar"><div class="brand"><b>⚡ FoodKart</b><span>SUPER ADMIN</span></div>
+ <nav id="adminNav"></nav><button class="nav-item logout" onclick="adminLogout()">↪ Logout</button></aside>
+ <div class="workspace"><header class="topbar"><button class="mobile-menu" onclick="toggleSidebar()">☰</button>
+ <div class="breadcrumb" id="breadcrumb">Dashboard</div><div class="top-actions">
+ <input id="globalSearch" class="global-search" placeholder="Search customers, orders, restaurants…" oninput="globalSearch(this.value)">
+ <button class="icon-btn" onclick="loadModule('audit')">🔔</button><div class="avatar">SA</div></div></header>
+ <main id="adminMain"></main></div>
+</div>
+<div id="adminToast" class="toast"></div>
+<script src="super-admin.js?v=20261226"></script></body></html>

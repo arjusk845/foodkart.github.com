@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Delivery Partner Onboarding — FoodKart</title><link rel="stylesheet" href="partner.css">
+</head><body>
+<header><a href="index.html">← Back to FoodKart</a><b>Delivery Partner Onboarding</b><span id="headerStatus"></span></header>
+<main>
+ <section id="otpScreen" class="card otp-card"><div class="brand">🛵</div><h1>Join our delivery team</h1><p>Verify your mobile number to start your application.</p>
+ <label>Mobile number</label><div class="phone"><span>+91</span><input id="otpPhone" type="tel" inputmode="numeric" maxlength="10" placeholder="10-digit mobile"></div>
+ <button class="primary" onclick="sendPartnerOtp()">Send OTP</button>
+ <div id="otpBox" class="hidden"><label>Enter 6-digit OTP</label><input id="otpCode" inputmode="numeric" maxlength="6" placeholder="••••••">
+ <button class="primary" onclick="verifyPartnerOtp()">Verify & Continue</button></div><p id="otpMessage" class="message"></p></section>
+ <section id="onboarding" class="hidden">
+  <div class="progress"><div id="progressBar"></div></div><div id="stepLabels"></div>
+  <form id="partnerForm" onsubmit="event.preventDefault();submitApplication()">
+   <div class="step" data-step="1"><h2>Personal information</h2><div class="grid">
+    <div><label>Full name *</label><input name="fullName" required></div><div><label>Father's name</label><input name="fatherName"></div>
+    <div><label>Date of birth *</label><input name="dob" type="date" required></div><div><label>Gender</label><select name="gender"><option>Prefer not to say</option><option>Male</option><option>Female</option><option>Other</option></select></div>
+    <div><label>Mobile number *</label><input name="phone" id="partnerPhone" readonly></div><div><label>Email address *</label><input name="email" type="email" required></div>
+    <div><label>Emergency contact *</label><input name="emergencyPhone" inputmode="numeric" maxlength="10" required></div><div><label>Profile photo</label><input type="file" accept="image/*" onchange="readOne(this,'profilePhoto')"></div></div>
+    <div id="profilePhotoPreview" class="preview"></div></div>
+   <div class="step hidden" data-step="2"><h2>Identity verification (KYC)</h2><div class="grid">
+    <div><label>Document type *</label><select name="identityType" required><option>Aadhaar</option><option>PAN Card</option><option>Voter ID</option><option>Passport</option><option>Driving Licence</option></select></div>
+    <div><label>Document number *</label><input name="identityNumber" required></div>
+    <div><label>Document front *</label><input type="file" accept="image/*,.pdf" onchange="readOne(this,'identityFront')"></div>
+    <div><label>Document back</label><input type="file" accept="image/*,.pdf" onchange="readOne(this,'identityBack')"></div>
+    <div><label>Selfie verification *</label><input type="file" accept="image/*" onchange="readOne(this,'selfie')"></div></div><p class="notice">Only legally necessary KYC data is collected. Documents are restricted to authorized verification staff.</p></div>
+   <div class="step hidden" data-step="3"><h2>Address information</h2><div class="grid">
+    <div class="wide"><label>Current address *</label><textarea name="currentAddress" required></textarea></div><div class="wide"><label>Permanent address *</label><textarea name="permanentAddress" required></textarea></div>
+    <div><label>City *</label><input name="city" required></div><div><label>State *</label><input name="state" required></div><div><label>PIN code *</label><input name="pin" inputmode="numeric" maxlength="6" required></div><div><label>Landmark</label><input name="landmark"></div>
+    <div class="wide"><label>Preferred delivery zone *</label><select name="zone" required><option value="">Select zone</option><option>Central Zone</option><option>North Zone</option><option>South Zone</option><option>East Zone</option><option>West Zone</option></select></div></div></div>
+   <div class="step hidden" data-step="4"><h2>Vehicle information</h2><div class="grid">
+    <div><label>Vehicle type *</label><select name="vehicleType" required><option>Motorcycle</option><option>Scooter</option><option>Bicycle</option><option>Electric Vehicle</option></select></div>
+    <div><label>Registration number</label><input name="registrationNumber"></div><div><label>RC document</label><input type="file" accept="image/*,.pdf" onchange="readOne(this,'rcDocument')"></div>
+    <div><label>Driving licence number</label><input name="dlNumber"></div><div><label>DL expiry</label><input name="dlExpiry" type="date"></div>
+    <div><label>Insurance expiry</label><input name="insuranceExpiry" type="date"></div><div><label>Insurance document</label><input type="file" accept="image/*,.pdf" onchange="readOne(this,'insuranceDocument')"></div>
+    <div><label>Pollution certificate</label><input type="file" accept="image/*,.pdf" onchange="readOne(this,'pollutionDocument')"></div><div><label>Vehicle photo</label><input type="file" accept="image/*" onchange="readOne(this,'vehiclePhoto')"></div></div></div>
+   <div class="step hidden" data-step="5"><h2>Bank details</h2><div class="grid">
+    <div><label>Account holder name *</label><input name="accountHolder" required></div><div><label>Bank name *</label><input name="bankName" required></div>
+    <div><label>Account number *</label><input name="accountNumber" inputmode="numeric" required></div><div><label>Confirm account number *</label><input name="confirmAccount" inputmode="numeric" required></div>
+    <div><label>IFSC code *</label><input name="ifsc" maxlength="11" required></div><div><label>UPI ID</label><input name="upi"></div>
+    <div class="wide"><label>Cancelled cheque / bank proof *</label><input type="file" accept="image/*,.pdf" onchange="readOne(this,'bankProof')"></div></div><p class="notice">Bank details are masked for display. Do not share OTPs or passwords.</p></div>
+   <div class="step hidden" data-step="6"><h2>Work preferences</h2><div class="grid">
+    <div><label>Work type *</label><select name="workType" required><option>Full-time</option><option>Part-time</option></select></div><div><label>Preferred shift *</label><select name="shift" required><option>Morning</option><option>Afternoon</option><option>Evening</option><option>Night</option><option>Flexible</option></select></div>
+    <div><label>Preferred working hours</label><input name="workingHours" placeholder="e.g. 9 AM – 6 PM"></div><div><label>Previous delivery experience</label><select name="experience"><option>None</option><option>Less than 1 year</option><option>1–3 years</option><option>3+ years</option></select></div>
+    <div><label>Languages known</label><input name="languages" placeholder="e.g. Bengali, Hindi, English"></div><div><label>Weekly availability</label><input name="availability" placeholder="e.g. Mon–Sat"></div></div></div>
+   <div class="step hidden" data-step="7"><h2>Final review & consent</h2><div id="reviewSummary"></div>
+    <label class="check"><input name="terms" type="checkbox" required> I accept the Terms & Conditions and Privacy Policy.</label>
+    <label class="check"><input name="consent" type="checkbox" required> I consent to verification of my submitted information.</label></div>
+   <div class="actions"><button type="button" class="secondary" onclick="previousStep()">Back</button><button type="button" class="secondary" onclick="saveDraft()">Save draft</button><button type="button" id="nextBtn" class="primary" onclick="nextStep()">Continue</button></div>
+  </form>
+ </section>
+ <section id="statusScreen" class="card hidden"><h1>Application status</h1><div id="statusContent"></div><button class="secondary" onclick="showOnboarding()">Open application</button></section>
+</main>
+<div id="toast"></div><script src="partner.js"></script></body></html>

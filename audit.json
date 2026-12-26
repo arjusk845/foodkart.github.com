@@ -1,0 +1,2467 @@
+[
+  {
+    "id": "AUDmy3kgoak",
+    "at": "2026-12-25T22:32:58.364Z",
+    "actor": "super_admin",
+    "action": "change_pin",
+    "module": "security",
+    "target": "super_admin",
+    "previous": {},
+    "next": {},
+    "reason": "Super Admin PIN changed",
+    "ip": "::1"
+  },
+  {
+    "id": "AUDmy3ka7il",
+    "at": "2026-12-25T22:27:56.685Z",
+    "actor": "super_admin",
+    "action": "change_pin",
+    "module": "security",
+    "target": "super_admin",
+    "previous": {},
+    "next": {},
+    "reason": "Super Admin PIN changed",
+    "ip": "::1"
+  },
+  {
+    "id": "AUDmy3jxipp",
+    "at": "2026-12-25T22:18:04.669Z",
+    "actor": "super_admin",
+    "action": "create",
+    "module": "tenant_admin",
+    "target": "arju",
+    "previous": {},
+    "next": {
+      "id": "TEN-37084664-9716",
+      "name": "arju",
+      "slug": "arju",
+      "status": "Active",
+      "createdAt": "2026-12-25T22:18:04.665Z",
+      "adminPinHash": "2e2e48b7e7e1b49d10ca9f9464121e5d2a8635657612bdaf9760178647d99a4b"
+    },
+    "reason": "Tenant admin panel provisioned",
+    "ip": "::1"
+  },
+  {
+    "id": "AUDmy3d9k0v",
+    "at": "2026-12-25T19:11:28.927Z",
+    "actor": "super_admin",
+    "action": "update",
+    "module": "dishes",
+    "target": "d1",
+    "previous": {
+      "settings": {
+        "name": "FoodKart",
+        "tagline": "Order food online — fast delivery",
+        "deliveryFee": 30,
+        "freeAbove": 499,
+        "taxPct": 5,
+        "open": true,
+        "adminPin": "8927"
+      },
+      "restaurants": [
+        {
+          "id": "rmy3cewf2559",
+          "name": "box8",
+          "cuisine": "lemonade",
+          "rating": 4.5,
+          "time": "30-40 min",
+          "offer": "New partner 🎉",
+          "emoji": "🍽️",
+          "color": "#e23744",
+          "open": true
+        },
+        {
+          "id": "rmy3c6txk369",
+          "name": "demo",
+          "cuisine": "demo",
+          "rating": 4.5,
+          "time": "30-40 min",
+          "offer": "10%",
+          "emoji": "❤️",
+          "color": "#e23744",
+          "open": false
+        },
+        {
+          "id": "r1",
+          "name": "Spice Route",
+          "cuisine": "North Indian · Biryani",
+          "rating": 4.6,
+          "time": "30-40 min",
+          "offer": "50% OFF up to ₹100",
+          "emoji": "🍛",
+          "color": "#f97316",
+          "open": true
+        },
+        {
+          "id": "r2",
+          "name": "Burger Barn",
+          "cuisine": "Burgers · Fast Food",
+          "rating": 4.4,
+          "time": "20-30 min",
+          "offer": "Buy 1 Get 1 Free",
+          "emoji": "🍔",
+          "color": "#eab308",
+          "open": true
+        },
+        {
+          "id": "r3",
+          "name": "Pizza Piazza",
+          "cuisine": "Pizza · Italian",
+          "rating": 4.7,
+          "time": "25-35 min",
+          "offer": "40% OFF up to ₹120",
+          "emoji": "🍕",
+          "color": "#ef4444",
+          "open": true
+        },
+        {
+          "id": "r4",
+          "name": "Dragon Wok",
+          "cuisine": "Chinese · Momos",
+          "rating": 4.5,
+          "time": "25-35 min",
+          "offer": "Flat ₹75 OFF",
+          "emoji": "🥡",
+          "color": "#dc2626",
+          "open": true
+        },
+        {
+          "id": "r5",
+          "name": "Dosa Junction",
+          "cuisine": "South Indian",
+          "rating": 4.6,
+          "time": "20-30 min",
+          "offer": "Free Delivery",
+          "emoji": "🥞",
+          "color": "#16a34a",
+          "open": true
+        },
+        {
+          "id": "r6",
+          "name": "Sushi Sen",
+          "cuisine": "Japanese · Sushi",
+          "rating": 4.8,
+          "time": "35-45 min",
+          "offer": "20% OFF",
+          "emoji": "🍣",
+          "color": "#0ea5e9",
+          "open": true
+        },
+        {
+          "id": "r7",
+          "name": "Kebab King",
+          "cuisine": "Mughlai · Kebabs",
+          "rating": 4.5,
+          "time": "30-40 min",
+          "offer": "30% OFF up to ₹90",
+          "emoji": "🍢",
+          "color": "#92400e",
+          "open": true
+        },
+        {
+          "id": "r8",
+          "name": "Green Bowl",
+          "cuisine": "Healthy · Salads",
+          "rating": 4.4,
+          "time": "15-25 min",
+          "offer": "Flat ₹60 OFF",
+          "emoji": "🥗",
+          "color": "#22c55e",
+          "open": true
+        },
+        {
+          "id": "r9",
+          "name": "Sweet Tooth",
+          "cuisine": "Desserts · Bakery",
+          "rating": 4.7,
+          "time": "20-30 min",
+          "offer": "Buy 2 Get 1 Free",
+          "emoji": "🍰",
+          "color": "#ec4899",
+          "open": true
+        }
+      ],
+      "dishes": [
+        {
+          "id": "d1",
+          "restId": "r1",
+          "name": "Chicken Biryani",
+          "price": 249,
+          "emoji": "🍗",
+          "veg": false,
+          "cat": "Biryani",
+          "rating": "4.7",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d2",
+          "restId": "r1",
+          "name": "Mutton Biryani",
+          "price": 349,
+          "emoji": "🍖",
+          "veg": false,
+          "cat": "Biryani",
+          "rating": "4.5",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d3",
+          "restId": "r1",
+          "name": "Veg Biryani",
+          "price": 179,
+          "emoji": "🍚",
+          "veg": true,
+          "cat": "Biryani",
+          "rating": "4.3",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d4",
+          "restId": "r1",
+          "name": "Butter Chicken",
+          "price": 299,
+          "emoji": "🍗",
+          "veg": false,
+          "cat": "North Indian",
+          "rating": "4.1",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d5",
+          "restId": "r1",
+          "name": "Paneer Butter Masala",
+          "price": 249,
+          "emoji": "🧀",
+          "veg": true,
+          "cat": "North Indian",
+          "rating": "4.8",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d6",
+          "restId": "r1",
+          "name": "Dal Makhani",
+          "price": 199,
+          "emoji": "🍲",
+          "veg": true,
+          "cat": "North Indian",
+          "rating": "4.6",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d7",
+          "restId": "r2",
+          "name": "Classic Veg Burger",
+          "price": 99,
+          "emoji": "🍔",
+          "veg": true,
+          "cat": "Burger",
+          "rating": "4.4",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d8",
+          "restId": "r2",
+          "name": "Chicken Burger",
+          "price": 149,
+          "emoji": "🍔",
+          "veg": false,
+          "cat": "Burger",
+          "rating": "4.2",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d9",
+          "restId": "r2",
+          "name": "Cheese Blast Burger",
+          "price": 179,
+          "emoji": "🧀",
+          "veg": true,
+          "cat": "Burger",
+          "rating": "4.0",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d10",
+          "restId": "r2",
+          "name": "Cold Coffee",
+          "price": 129,
+          "emoji": "🧋",
+          "veg": true,
+          "cat": "Beverages",
+          "rating": "4.7",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d11",
+          "restId": "r2",
+          "name": "Masala Chai",
+          "price": 49,
+          "emoji": "☕",
+          "veg": true,
+          "cat": "Beverages",
+          "rating": "4.5",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d12",
+          "restId": "r2",
+          "name": "Fresh Lime Soda",
+          "price": 69,
+          "emoji": "🍋",
+          "veg": true,
+          "cat": "Beverages",
+          "rating": "4.3",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d13",
+          "restId": "r3",
+          "name": "Margherita Pizza",
+          "price": 199,
+          "emoji": "🍕",
+          "veg": true,
+          "cat": "Pizza",
+          "rating": "4.1",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d14",
+          "restId": "r3",
+          "name": "Pepperoni Pizza",
+          "price": 349,
+          "emoji": "🍕",
+          "veg": false,
+          "cat": "Pizza",
+          "rating": "4.8",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d15",
+          "restId": "r3",
+          "name": "Paneer Tikka Pizza",
+          "price": 299,
+          "emoji": "🍕",
+          "veg": true,
+          "cat": "Pizza",
+          "rating": "4.6",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d16",
+          "restId": "r3",
+          "name": "Choco Lava Cake",
+          "price": 109,
+          "emoji": "🍫",
+          "veg": true,
+          "cat": "Desserts",
+          "rating": "4.4",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d17",
+          "restId": "r3",
+          "name": "Gulab Jamun (4 pc)",
+          "price": 99,
+          "emoji": "🍮",
+          "veg": true,
+          "cat": "Desserts",
+          "rating": "4.2",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d18",
+          "restId": "r3",
+          "name": "Cheesecake Slice",
+          "price": 179,
+          "emoji": "🍰",
+          "veg": true,
+          "cat": "Desserts",
+          "rating": "4.0",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d19",
+          "restId": "r4",
+          "name": "Hakka Noodles",
+          "price": 169,
+          "emoji": "🍜",
+          "veg": true,
+          "cat": "Chinese",
+          "rating": "4.7",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d20",
+          "restId": "r4",
+          "name": "Chilli Chicken",
+          "price": 229,
+          "emoji": "🌶️",
+          "veg": false,
+          "cat": "Chinese",
+          "rating": "4.5",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d21",
+          "restId": "r4",
+          "name": "Steamed Momos (8 pc)",
+          "price": 129,
+          "emoji": "🥟",
+          "veg": true,
+          "cat": "Chinese",
+          "rating": "4.3",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d22",
+          "restId": "r4",
+          "name": "Cold Coffee",
+          "price": 129,
+          "emoji": "🧋",
+          "veg": true,
+          "cat": "Beverages",
+          "rating": "4.1",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d23",
+          "restId": "r4",
+          "name": "Masala Chai",
+          "price": 49,
+          "emoji": "☕",
+          "veg": true,
+          "cat": "Beverages",
+          "rating": "4.8",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d24",
+          "restId": "r4",
+          "name": "Fresh Lime Soda",
+          "price": 69,
+          "emoji": "🍋",
+          "veg": true,
+          "cat": "Beverages",
+          "rating": "4.6",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d25",
+          "restId": "r5",
+          "name": "Masala Dosa",
+          "price": 119,
+          "emoji": "🥞",
+          "veg": true,
+          "cat": "South Indian",
+          "rating": "4.4",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d26",
+          "restId": "r5",
+          "name": "Idli Sambar (4 pc)",
+          "price": 79,
+          "emoji": "🍥",
+          "veg": true,
+          "cat": "South Indian",
+          "rating": "4.2",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d27",
+          "restId": "r5",
+          "name": "Medu Vada",
+          "price": 89,
+          "emoji": "🍩",
+          "veg": true,
+          "cat": "South Indian",
+          "rating": "4.0",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d28",
+          "restId": "r5",
+          "name": "Cold Coffee",
+          "price": 129,
+          "emoji": "🧋",
+          "veg": true,
+          "cat": "Beverages",
+          "rating": "4.7",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d29",
+          "restId": "r5",
+          "name": "Masala Chai",
+          "price": 49,
+          "emoji": "☕",
+          "veg": true,
+          "cat": "Beverages",
+          "rating": "4.5",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d30",
+          "restId": "r5",
+          "name": "Fresh Lime Soda",
+          "price": 69,
+          "emoji": "🍋",
+          "veg": true,
+          "cat": "Beverages",
+          "rating": "4.3",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d31",
+          "restId": "r6",
+          "name": "Hakka Noodles",
+          "price": 169,
+          "emoji": "🍜",
+          "veg": true,
+          "cat": "Chinese",
+          "rating": "4.1",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d32",
+          "restId": "r6",
+          "name": "Chilli Chicken",
+          "price": 229,
+          "emoji": "🌶️",
+          "veg": false,
+          "cat": "Chinese",
+          "rating": "4.8",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d33",
+          "restId": "r6",
+          "name": "Steamed Momos (8 pc)",
+          "price": 129,
+          "emoji": "🥟",
+          "veg": true,
+          "cat": "Chinese",
+          "rating": "4.6",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d34",
+          "restId": "r6",
+          "name": "Quinoa Salad Bowl",
+          "price": 219,
+          "emoji": "🥗",
+          "veg": true,
+          "cat": "Healthy",
+          "rating": "4.4",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d35",
+          "restId": "r6",
+          "name": "Grilled Chicken Bowl",
+          "price": 259,
+          "emoji": "🥙",
+          "veg": false,
+          "cat": "Healthy",
+          "rating": "4.2",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d36",
+          "restId": "r6",
+          "name": "Fruit Bowl",
+          "price": 149,
+          "emoji": "🍎",
+          "veg": true,
+          "cat": "Healthy",
+          "rating": "4.0",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d37",
+          "restId": "r7",
+          "name": "Butter Chicken",
+          "price": 299,
+          "emoji": "🍗",
+          "veg": false,
+          "cat": "North Indian",
+          "rating": "4.7",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d38",
+          "restId": "r7",
+          "name": "Paneer Butter Masala",
+          "price": 249,
+          "emoji": "🧀",
+          "veg": true,
+          "cat": "North Indian",
+          "rating": "4.5",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d39",
+          "restId": "r7",
+          "name": "Dal Makhani",
+          "price": 199,
+          "emoji": "🍲",
+          "veg": true,
+          "cat": "North Indian",
+          "rating": "4.3",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d40",
+          "restId": "r7",
+          "name": "Chicken Biryani",
+          "price": 249,
+          "emoji": "🍗",
+          "veg": false,
+          "cat": "Biryani",
+          "rating": "4.1",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d41",
+          "restId": "r7",
+          "name": "Mutton Biryani",
+          "price": 349,
+          "emoji": "🍖",
+          "veg": false,
+          "cat": "Biryani",
+          "rating": "4.8",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d42",
+          "restId": "r7",
+          "name": "Veg Biryani",
+          "price": 179,
+          "emoji": "🍚",
+          "veg": true,
+          "cat": "Biryani",
+          "rating": "4.6",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d43",
+          "restId": "r8",
+          "name": "Quinoa Salad Bowl",
+          "price": 219,
+          "emoji": "🥗",
+          "veg": true,
+          "cat": "Healthy",
+          "rating": "4.4",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d44",
+          "restId": "r8",
+          "name": "Grilled Chicken Bowl",
+          "price": 259,
+          "emoji": "🥙",
+          "veg": false,
+          "cat": "Healthy",
+          "rating": "4.2",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d45",
+          "restId": "r8",
+          "name": "Fruit Bowl",
+          "price": 149,
+          "emoji": "🍎",
+          "veg": true,
+          "cat": "Healthy",
+          "rating": "4.0",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d46",
+          "restId": "r8",
+          "name": "Cold Coffee",
+          "price": 129,
+          "emoji": "🧋",
+          "veg": true,
+          "cat": "Beverages",
+          "rating": "4.7",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d47",
+          "restId": "r8",
+          "name": "Masala Chai",
+          "price": 49,
+          "emoji": "☕",
+          "veg": true,
+          "cat": "Beverages",
+          "rating": "4.5",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d48",
+          "restId": "r8",
+          "name": "Fresh Lime Soda",
+          "price": 69,
+          "emoji": "🍋",
+          "veg": true,
+          "cat": "Beverages",
+          "rating": "4.3",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d49",
+          "restId": "r9",
+          "name": "Choco Lava Cake",
+          "price": 109,
+          "emoji": "🍫",
+          "veg": true,
+          "cat": "Desserts",
+          "rating": "4.1",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d50",
+          "restId": "r9",
+          "name": "Gulab Jamun (4 pc)",
+          "price": 99,
+          "emoji": "🍮",
+          "veg": true,
+          "cat": "Desserts",
+          "rating": "4.8",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d51",
+          "restId": "r9",
+          "name": "Cheesecake Slice",
+          "price": 179,
+          "emoji": "🍰",
+          "veg": true,
+          "cat": "Desserts",
+          "rating": "4.6",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d52",
+          "restId": "r9",
+          "name": "Cold Coffee",
+          "price": 129,
+          "emoji": "🧋",
+          "veg": true,
+          "cat": "Beverages",
+          "rating": "4.4",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d53",
+          "restId": "r9",
+          "name": "Masala Chai",
+          "price": 49,
+          "emoji": "☕",
+          "veg": true,
+          "cat": "Beverages",
+          "rating": "4.2",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d54",
+          "restId": "r9",
+          "name": "Fresh Lime Soda",
+          "price": 69,
+          "emoji": "🍋",
+          "veg": true,
+          "cat": "Beverages",
+          "rating": "4.0",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        }
+      ],
+      "coupons": [
+        {
+          "code": "WELCOME50",
+          "off": 50,
+          "min": 199
+        },
+        {
+          "code": "FREEDEL",
+          "off": 30,
+          "min": 299
+        },
+        {
+          "code": "FOOD100",
+          "off": 100,
+          "min": 499
+        }
+      ],
+      "orders": [
+        {
+          "id": "ORDmy3bwrbi580",
+          "at": "26/12/2026, 12:03:32 am",
+          "name": "sk arju",
+          "phone": "8927008459",
+          "addr": "chhatraganj",
+          "pay": "Cash on Delivery",
+          "items": [
+            {
+              "name": "Masala Chai",
+              "q": 1,
+              "price": 49
+            }
+          ],
+          "total": 81,
+          "status": "Placed",
+          "rider": "",
+          "rating": 5
+        }
+      ],
+      "riders": [
+        {
+          "id": "Rmy3c37tt396",
+          "name": "Sk Arju",
+          "phone": "8927008459",
+          "vehicle": "Bike",
+          "city": "banglore",
+          "status": "Approved"
+        }
+      ],
+      "partners": [
+        {
+          "id": "Pmy3c59q3169",
+          "name": "box8",
+          "owner": "sk arju",
+          "phone": "8927008459",
+          "cuisine": "lemonade",
+          "city": "banglore",
+          "status": "Approved"
+        }
+      ],
+      "cart": {},
+      "favs": [],
+      "addresses": [
+        "chhatraganj"
+      ],
+      "customer": {
+        "name": "sk arju",
+        "phone": "8927008459"
+      }
+    },
+    "next": {
+      "settings": {
+        "name": "FoodKart",
+        "tagline": "Order food online — fast delivery",
+        "deliveryFee": 30,
+        "freeAbove": 499,
+        "taxPct": 5,
+        "open": true,
+        "adminPin": "8927"
+      },
+      "restaurants": [
+        {
+          "id": "rmy3cewf2559",
+          "name": "box8",
+          "cuisine": "lemonade",
+          "rating": 4.5,
+          "time": "30-40 min",
+          "offer": "New partner 🎉",
+          "emoji": "🍽️",
+          "color": "#e23744",
+          "open": true
+        },
+        {
+          "id": "rmy3c6txk369",
+          "name": "demo",
+          "cuisine": "demo",
+          "rating": 4.5,
+          "time": "30-40 min",
+          "offer": "10%",
+          "emoji": "❤️",
+          "color": "#e23744",
+          "open": false
+        },
+        {
+          "id": "r1",
+          "name": "Spice Route",
+          "cuisine": "North Indian · Biryani",
+          "rating": 4.6,
+          "time": "30-40 min",
+          "offer": "50% OFF up to ₹100",
+          "emoji": "🍛",
+          "color": "#f97316",
+          "open": true
+        },
+        {
+          "id": "r2",
+          "name": "Burger Barn",
+          "cuisine": "Burgers · Fast Food",
+          "rating": 4.4,
+          "time": "20-30 min",
+          "offer": "Buy 1 Get 1 Free",
+          "emoji": "🍔",
+          "color": "#eab308",
+          "open": true
+        },
+        {
+          "id": "r3",
+          "name": "Pizza Piazza",
+          "cuisine": "Pizza · Italian",
+          "rating": 4.7,
+          "time": "25-35 min",
+          "offer": "40% OFF up to ₹120",
+          "emoji": "🍕",
+          "color": "#ef4444",
+          "open": true
+        },
+        {
+          "id": "r4",
+          "name": "Dragon Wok",
+          "cuisine": "Chinese · Momos",
+          "rating": 4.5,
+          "time": "25-35 min",
+          "offer": "Flat ₹75 OFF",
+          "emoji": "🥡",
+          "color": "#dc2626",
+          "open": true
+        },
+        {
+          "id": "r5",
+          "name": "Dosa Junction",
+          "cuisine": "South Indian",
+          "rating": 4.6,
+          "time": "20-30 min",
+          "offer": "Free Delivery",
+          "emoji": "🥞",
+          "color": "#16a34a",
+          "open": true
+        },
+        {
+          "id": "r6",
+          "name": "Sushi Sen",
+          "cuisine": "Japanese · Sushi",
+          "rating": 4.8,
+          "time": "35-45 min",
+          "offer": "20% OFF",
+          "emoji": "🍣",
+          "color": "#0ea5e9",
+          "open": true
+        },
+        {
+          "id": "r7",
+          "name": "Kebab King",
+          "cuisine": "Mughlai · Kebabs",
+          "rating": 4.5,
+          "time": "30-40 min",
+          "offer": "30% OFF up to ₹90",
+          "emoji": "🍢",
+          "color": "#92400e",
+          "open": true
+        },
+        {
+          "id": "r8",
+          "name": "Green Bowl",
+          "cuisine": "Healthy · Salads",
+          "rating": 4.4,
+          "time": "15-25 min",
+          "offer": "Flat ₹60 OFF",
+          "emoji": "🥗",
+          "color": "#22c55e",
+          "open": true
+        },
+        {
+          "id": "r9",
+          "name": "Sweet Tooth",
+          "cuisine": "Desserts · Bakery",
+          "rating": 4.7,
+          "time": "20-30 min",
+          "offer": "Buy 2 Get 1 Free",
+          "emoji": "🍰",
+          "color": "#ec4899",
+          "open": true
+        }
+      ],
+      "dishes": [
+        {
+          "id": "d1",
+          "restId": "r1",
+          "name": "Chicken Biryani",
+          "price": 249,
+          "emoji": "🍗",
+          "veg": false,
+          "cat": "Biryani",
+          "rating": "4.7",
+          "desc": "Freshly prepared, packed hot and delivered fast.",
+          "photos": [
+            "data:image/jpeg;base64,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"
+          ]
+        },
+        {
+          "id": "d2",
+          "restId": "r1",
+          "name": "Mutton Biryani",
+          "price": 349,
+          "emoji": "🍖",
+          "veg": false,
+          "cat": "Biryani",
+          "rating": "4.5",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d3",
+          "restId": "r1",
+          "name": "Veg Biryani",
+          "price": 179,
+          "emoji": "🍚",
+          "veg": true,
+          "cat": "Biryani",
+          "rating": "4.3",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d4",
+          "restId": "r1",
+          "name": "Butter Chicken",
+          "price": 299,
+          "emoji": "🍗",
+          "veg": false,
+          "cat": "North Indian",
+          "rating": "4.1",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d5",
+          "restId": "r1",
+          "name": "Paneer Butter Masala",
+          "price": 249,
+          "emoji": "🧀",
+          "veg": true,
+          "cat": "North Indian",
+          "rating": "4.8",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d6",
+          "restId": "r1",
+          "name": "Dal Makhani",
+          "price": 199,
+          "emoji": "🍲",
+          "veg": true,
+          "cat": "North Indian",
+          "rating": "4.6",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d7",
+          "restId": "r2",
+          "name": "Classic Veg Burger",
+          "price": 99,
+          "emoji": "🍔",
+          "veg": true,
+          "cat": "Burger",
+          "rating": "4.4",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d8",
+          "restId": "r2",
+          "name": "Chicken Burger",
+          "price": 149,
+          "emoji": "🍔",
+          "veg": false,
+          "cat": "Burger",
+          "rating": "4.2",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d9",
+          "restId": "r2",
+          "name": "Cheese Blast Burger",
+          "price": 179,
+          "emoji": "🧀",
+          "veg": true,
+          "cat": "Burger",
+          "rating": "4.0",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d10",
+          "restId": "r2",
+          "name": "Cold Coffee",
+          "price": 129,
+          "emoji": "🧋",
+          "veg": true,
+          "cat": "Beverages",
+          "rating": "4.7",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d11",
+          "restId": "r2",
+          "name": "Masala Chai",
+          "price": 49,
+          "emoji": "☕",
+          "veg": true,
+          "cat": "Beverages",
+          "rating": "4.5",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d12",
+          "restId": "r2",
+          "name": "Fresh Lime Soda",
+          "price": 69,
+          "emoji": "🍋",
+          "veg": true,
+          "cat": "Beverages",
+          "rating": "4.3",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d13",
+          "restId": "r3",
+          "name": "Margherita Pizza",
+          "price": 199,
+          "emoji": "🍕",
+          "veg": true,
+          "cat": "Pizza",
+          "rating": "4.1",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d14",
+          "restId": "r3",
+          "name": "Pepperoni Pizza",
+          "price": 349,
+          "emoji": "🍕",
+          "veg": false,
+          "cat": "Pizza",
+          "rating": "4.8",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d15",
+          "restId": "r3",
+          "name": "Paneer Tikka Pizza",
+          "price": 299,
+          "emoji": "🍕",
+          "veg": true,
+          "cat": "Pizza",
+          "rating": "4.6",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d16",
+          "restId": "r3",
+          "name": "Choco Lava Cake",
+          "price": 109,
+          "emoji": "🍫",
+          "veg": true,
+          "cat": "Desserts",
+          "rating": "4.4",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d17",
+          "restId": "r3",
+          "name": "Gulab Jamun (4 pc)",
+          "price": 99,
+          "emoji": "🍮",
+          "veg": true,
+          "cat": "Desserts",
+          "rating": "4.2",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d18",
+          "restId": "r3",
+          "name": "Cheesecake Slice",
+          "price": 179,
+          "emoji": "🍰",
+          "veg": true,
+          "cat": "Desserts",
+          "rating": "4.0",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d19",
+          "restId": "r4",
+          "name": "Hakka Noodles",
+          "price": 169,
+          "emoji": "🍜",
+          "veg": true,
+          "cat": "Chinese",
+          "rating": "4.7",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d20",
+          "restId": "r4",
+          "name": "Chilli Chicken",
+          "price": 229,
+          "emoji": "🌶️",
+          "veg": false,
+          "cat": "Chinese",
+          "rating": "4.5",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d21",
+          "restId": "r4",
+          "name": "Steamed Momos (8 pc)",
+          "price": 129,
+          "emoji": "🥟",
+          "veg": true,
+          "cat": "Chinese",
+          "rating": "4.3",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d22",
+          "restId": "r4",
+          "name": "Cold Coffee",
+          "price": 129,
+          "emoji": "🧋",
+          "veg": true,
+          "cat": "Beverages",
+          "rating": "4.1",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d23",
+          "restId": "r4",
+          "name": "Masala Chai",
+          "price": 49,
+          "emoji": "☕",
+          "veg": true,
+          "cat": "Beverages",
+          "rating": "4.8",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d24",
+          "restId": "r4",
+          "name": "Fresh Lime Soda",
+          "price": 69,
+          "emoji": "🍋",
+          "veg": true,
+          "cat": "Beverages",
+          "rating": "4.6",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d25",
+          "restId": "r5",
+          "name": "Masala Dosa",
+          "price": 119,
+          "emoji": "🥞",
+          "veg": true,
+          "cat": "South Indian",
+          "rating": "4.4",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d26",
+          "restId": "r5",
+          "name": "Idli Sambar (4 pc)",
+          "price": 79,
+          "emoji": "🍥",
+          "veg": true,
+          "cat": "South Indian",
+          "rating": "4.2",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d27",
+          "restId": "r5",
+          "name": "Medu Vada",
+          "price": 89,
+          "emoji": "🍩",
+          "veg": true,
+          "cat": "South Indian",
+          "rating": "4.0",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d28",
+          "restId": "r5",
+          "name": "Cold Coffee",
+          "price": 129,
+          "emoji": "🧋",
+          "veg": true,
+          "cat": "Beverages",
+          "rating": "4.7",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d29",
+          "restId": "r5",
+          "name": "Masala Chai",
+          "price": 49,
+          "emoji": "☕",
+          "veg": true,
+          "cat": "Beverages",
+          "rating": "4.5",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d30",
+          "restId": "r5",
+          "name": "Fresh Lime Soda",
+          "price": 69,
+          "emoji": "🍋",
+          "veg": true,
+          "cat": "Beverages",
+          "rating": "4.3",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d31",
+          "restId": "r6",
+          "name": "Hakka Noodles",
+          "price": 169,
+          "emoji": "🍜",
+          "veg": true,
+          "cat": "Chinese",
+          "rating": "4.1",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d32",
+          "restId": "r6",
+          "name": "Chilli Chicken",
+          "price": 229,
+          "emoji": "🌶️",
+          "veg": false,
+          "cat": "Chinese",
+          "rating": "4.8",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d33",
+          "restId": "r6",
+          "name": "Steamed Momos (8 pc)",
+          "price": 129,
+          "emoji": "🥟",
+          "veg": true,
+          "cat": "Chinese",
+          "rating": "4.6",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d34",
+          "restId": "r6",
+          "name": "Quinoa Salad Bowl",
+          "price": 219,
+          "emoji": "🥗",
+          "veg": true,
+          "cat": "Healthy",
+          "rating": "4.4",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d35",
+          "restId": "r6",
+          "name": "Grilled Chicken Bowl",
+          "price": 259,
+          "emoji": "🥙",
+          "veg": false,
+          "cat": "Healthy",
+          "rating": "4.2",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d36",
+          "restId": "r6",
+          "name": "Fruit Bowl",
+          "price": 149,
+          "emoji": "🍎",
+          "veg": true,
+          "cat": "Healthy",
+          "rating": "4.0",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d37",
+          "restId": "r7",
+          "name": "Butter Chicken",
+          "price": 299,
+          "emoji": "🍗",
+          "veg": false,
+          "cat": "North Indian",
+          "rating": "4.7",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d38",
+          "restId": "r7",
+          "name": "Paneer Butter Masala",
+          "price": 249,
+          "emoji": "🧀",
+          "veg": true,
+          "cat": "North Indian",
+          "rating": "4.5",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d39",
+          "restId": "r7",
+          "name": "Dal Makhani",
+          "price": 199,
+          "emoji": "🍲",
+          "veg": true,
+          "cat": "North Indian",
+          "rating": "4.3",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d40",
+          "restId": "r7",
+          "name": "Chicken Biryani",
+          "price": 249,
+          "emoji": "🍗",
+          "veg": false,
+          "cat": "Biryani",
+          "rating": "4.1",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d41",
+          "restId": "r7",
+          "name": "Mutton Biryani",
+          "price": 349,
+          "emoji": "🍖",
+          "veg": false,
+          "cat": "Biryani",
+          "rating": "4.8",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d42",
+          "restId": "r7",
+          "name": "Veg Biryani",
+          "price": 179,
+          "emoji": "🍚",
+          "veg": true,
+          "cat": "Biryani",
+          "rating": "4.6",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d43",
+          "restId": "r8",
+          "name": "Quinoa Salad Bowl",
+          "price": 219,
+          "emoji": "🥗",
+          "veg": true,
+          "cat": "Healthy",
+          "rating": "4.4",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d44",
+          "restId": "r8",
+          "name": "Grilled Chicken Bowl",
+          "price": 259,
+          "emoji": "🥙",
+          "veg": false,
+          "cat": "Healthy",
+          "rating": "4.2",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d45",
+          "restId": "r8",
+          "name": "Fruit Bowl",
+          "price": 149,
+          "emoji": "🍎",
+          "veg": true,
+          "cat": "Healthy",
+          "rating": "4.0",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d46",
+          "restId": "r8",
+          "name": "Cold Coffee",
+          "price": 129,
+          "emoji": "🧋",
+          "veg": true,
+          "cat": "Beverages",
+          "rating": "4.7",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d47",
+          "restId": "r8",
+          "name": "Masala Chai",
+          "price": 49,
+          "emoji": "☕",
+          "veg": true,
+          "cat": "Beverages",
+          "rating": "4.5",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d48",
+          "restId": "r8",
+          "name": "Fresh Lime Soda",
+          "price": 69,
+          "emoji": "🍋",
+          "veg": true,
+          "cat": "Beverages",
+          "rating": "4.3",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d49",
+          "restId": "r9",
+          "name": "Choco Lava Cake",
+          "price": 109,
+          "emoji": "🍫",
+          "veg": true,
+          "cat": "Desserts",
+          "rating": "4.1",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d50",
+          "restId": "r9",
+          "name": "Gulab Jamun (4 pc)",
+          "price": 99,
+          "emoji": "🍮",
+          "veg": true,
+          "cat": "Desserts",
+          "rating": "4.8",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d51",
+          "restId": "r9",
+          "name": "Cheesecake Slice",
+          "price": 179,
+          "emoji": "🍰",
+          "veg": true,
+          "cat": "Desserts",
+          "rating": "4.6",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d52",
+          "restId": "r9",
+          "name": "Cold Coffee",
+          "price": 129,
+          "emoji": "🧋",
+          "veg": true,
+          "cat": "Beverages",
+          "rating": "4.4",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d53",
+          "restId": "r9",
+          "name": "Masala Chai",
+          "price": 49,
+          "emoji": "☕",
+          "veg": true,
+          "cat": "Beverages",
+          "rating": "4.2",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d54",
+          "restId": "r9",
+          "name": "Fresh Lime Soda",
+          "price": 69,
+          "emoji": "🍋",
+          "veg": true,
+          "cat": "Beverages",
+          "rating": "4.0",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        }
+      ],
+      "coupons": [
+        {
+          "code": "WELCOME50",
+          "off": 50,
+          "min": 199
+        },
+        {
+          "code": "FREEDEL",
+          "off": 30,
+          "min": 299
+        },
+        {
+          "code": "FOOD100",
+          "off": 100,
+          "min": 499
+        }
+      ],
+      "orders": [
+        {
+          "id": "ORDmy3bwrbi580",
+          "at": "26/12/2026, 12:03:32 am",
+          "name": "sk arju",
+          "phone": "8927008459",
+          "addr": "chhatraganj",
+          "pay": "Cash on Delivery",
+          "items": [
+            {
+              "name": "Masala Chai",
+              "q": 1,
+              "price": 49
+            }
+          ],
+          "total": 81,
+          "status": "Placed",
+          "rider": "",
+          "rating": 5
+        }
+      ],
+      "riders": [
+        {
+          "id": "Rmy3c37tt396",
+          "name": "Sk Arju",
+          "phone": "8927008459",
+          "vehicle": "Bike",
+          "city": "banglore",
+          "status": "Approved"
+        }
+      ],
+      "partners": [
+        {
+          "id": "Pmy3c59q3169",
+          "name": "box8",
+          "owner": "sk arju",
+          "phone": "8927008459",
+          "cuisine": "lemonade",
+          "city": "banglore",
+          "status": "Approved"
+        }
+      ],
+      "cart": {},
+      "favs": [],
+      "addresses": [
+        "chhatraganj"
+      ],
+      "customer": {
+        "name": "sk arju",
+        "phone": "8927008459"
+      }
+    },
+    "reason": "Dish photos updated",
+    "ip": "::1"
+  },
+  {
+    "id": "AUDmy3cvbkc",
+    "at": "2026-12-25T19:00:24.780Z",
+    "actor": "super_admin",
+    "action": "test",
+    "module": "system",
+    "target": "health",
+    "previous": {
+      "settings": {
+        "name": "FoodKart",
+        "tagline": "Order food online — fast delivery",
+        "deliveryFee": 30,
+        "freeAbove": 499,
+        "taxPct": 5,
+        "open": true,
+        "adminPin": "8927"
+      },
+      "restaurants": [
+        {
+          "id": "rmy3cewf2559",
+          "name": "box8",
+          "cuisine": "lemonade",
+          "rating": 4.5,
+          "time": "30-40 min",
+          "offer": "New partner 🎉",
+          "emoji": "🍽️",
+          "color": "#e23744",
+          "open": true
+        },
+        {
+          "id": "rmy3c6txk369",
+          "name": "demo",
+          "cuisine": "demo",
+          "rating": 4.5,
+          "time": "30-40 min",
+          "offer": "10%",
+          "emoji": "❤️",
+          "color": "#e23744",
+          "open": false
+        },
+        {
+          "id": "r1",
+          "name": "Spice Route",
+          "cuisine": "North Indian · Biryani",
+          "rating": 4.6,
+          "time": "30-40 min",
+          "offer": "50% OFF up to ₹100",
+          "emoji": "🍛",
+          "color": "#f97316",
+          "open": true
+        },
+        {
+          "id": "r2",
+          "name": "Burger Barn",
+          "cuisine": "Burgers · Fast Food",
+          "rating": 4.4,
+          "time": "20-30 min",
+          "offer": "Buy 1 Get 1 Free",
+          "emoji": "🍔",
+          "color": "#eab308",
+          "open": true
+        },
+        {
+          "id": "r3",
+          "name": "Pizza Piazza",
+          "cuisine": "Pizza · Italian",
+          "rating": 4.7,
+          "time": "25-35 min",
+          "offer": "40% OFF up to ₹120",
+          "emoji": "🍕",
+          "color": "#ef4444",
+          "open": true
+        },
+        {
+          "id": "r4",
+          "name": "Dragon Wok",
+          "cuisine": "Chinese · Momos",
+          "rating": 4.5,
+          "time": "25-35 min",
+          "offer": "Flat ₹75 OFF",
+          "emoji": "🥡",
+          "color": "#dc2626",
+          "open": true
+        },
+        {
+          "id": "r5",
+          "name": "Dosa Junction",
+          "cuisine": "South Indian",
+          "rating": 4.6,
+          "time": "20-30 min",
+          "offer": "Free Delivery",
+          "emoji": "🥞",
+          "color": "#16a34a",
+          "open": true
+        },
+        {
+          "id": "r6",
+          "name": "Sushi Sen",
+          "cuisine": "Japanese · Sushi",
+          "rating": 4.8,
+          "time": "35-45 min",
+          "offer": "20% OFF",
+          "emoji": "🍣",
+          "color": "#0ea5e9",
+          "open": true
+        },
+        {
+          "id": "r7",
+          "name": "Kebab King",
+          "cuisine": "Mughlai · Kebabs",
+          "rating": 4.5,
+          "time": "30-40 min",
+          "offer": "30% OFF up to ₹90",
+          "emoji": "🍢",
+          "color": "#92400e",
+          "open": true
+        },
+        {
+          "id": "r8",
+          "name": "Green Bowl",
+          "cuisine": "Healthy · Salads",
+          "rating": 4.4,
+          "time": "15-25 min",
+          "offer": "Flat ₹60 OFF",
+          "emoji": "🥗",
+          "color": "#22c55e",
+          "open": true
+        },
+        {
+          "id": "r9",
+          "name": "Sweet Tooth",
+          "cuisine": "Desserts · Bakery",
+          "rating": 4.7,
+          "time": "20-30 min",
+          "offer": "Buy 2 Get 1 Free",
+          "emoji": "🍰",
+          "color": "#ec4899",
+          "open": true
+        }
+      ],
+      "dishes": [
+        {
+          "id": "d1",
+          "restId": "r1",
+          "name": "Chicken Biryani",
+          "price": 249,
+          "emoji": "🍗",
+          "veg": false,
+          "cat": "Biryani",
+          "rating": "4.7",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d2",
+          "restId": "r1",
+          "name": "Mutton Biryani",
+          "price": 349,
+          "emoji": "🍖",
+          "veg": false,
+          "cat": "Biryani",
+          "rating": "4.5",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d3",
+          "restId": "r1",
+          "name": "Veg Biryani",
+          "price": 179,
+          "emoji": "🍚",
+          "veg": true,
+          "cat": "Biryani",
+          "rating": "4.3",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d4",
+          "restId": "r1",
+          "name": "Butter Chicken",
+          "price": 299,
+          "emoji": "🍗",
+          "veg": false,
+          "cat": "North Indian",
+          "rating": "4.1",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d5",
+          "restId": "r1",
+          "name": "Paneer Butter Masala",
+          "price": 249,
+          "emoji": "🧀",
+          "veg": true,
+          "cat": "North Indian",
+          "rating": "4.8",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d6",
+          "restId": "r1",
+          "name": "Dal Makhani",
+          "price": 199,
+          "emoji": "🍲",
+          "veg": true,
+          "cat": "North Indian",
+          "rating": "4.6",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d7",
+          "restId": "r2",
+          "name": "Classic Veg Burger",
+          "price": 99,
+          "emoji": "🍔",
+          "veg": true,
+          "cat": "Burger",
+          "rating": "4.4",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d8",
+          "restId": "r2",
+          "name": "Chicken Burger",
+          "price": 149,
+          "emoji": "🍔",
+          "veg": false,
+          "cat": "Burger",
+          "rating": "4.2",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d9",
+          "restId": "r2",
+          "name": "Cheese Blast Burger",
+          "price": 179,
+          "emoji": "🧀",
+          "veg": true,
+          "cat": "Burger",
+          "rating": "4.0",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d10",
+          "restId": "r2",
+          "name": "Cold Coffee",
+          "price": 129,
+          "emoji": "🧋",
+          "veg": true,
+          "cat": "Beverages",
+          "rating": "4.7",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d11",
+          "restId": "r2",
+          "name": "Masala Chai",
+          "price": 49,
+          "emoji": "☕",
+          "veg": true,
+          "cat": "Beverages",
+          "rating": "4.5",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d12",
+          "restId": "r2",
+          "name": "Fresh Lime Soda",
+          "price": 69,
+          "emoji": "🍋",
+          "veg": true,
+          "cat": "Beverages",
+          "rating": "4.3",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d13",
+          "restId": "r3",
+          "name": "Margherita Pizza",
+          "price": 199,
+          "emoji": "🍕",
+          "veg": true,
+          "cat": "Pizza",
+          "rating": "4.1",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d14",
+          "restId": "r3",
+          "name": "Pepperoni Pizza",
+          "price": 349,
+          "emoji": "🍕",
+          "veg": false,
+          "cat": "Pizza",
+          "rating": "4.8",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d15",
+          "restId": "r3",
+          "name": "Paneer Tikka Pizza",
+          "price": 299,
+          "emoji": "🍕",
+          "veg": true,
+          "cat": "Pizza",
+          "rating": "4.6",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d16",
+          "restId": "r3",
+          "name": "Choco Lava Cake",
+          "price": 109,
+          "emoji": "🍫",
+          "veg": true,
+          "cat": "Desserts",
+          "rating": "4.4",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d17",
+          "restId": "r3",
+          "name": "Gulab Jamun (4 pc)",
+          "price": 99,
+          "emoji": "🍮",
+          "veg": true,
+          "cat": "Desserts",
+          "rating": "4.2",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d18",
+          "restId": "r3",
+          "name": "Cheesecake Slice",
+          "price": 179,
+          "emoji": "🍰",
+          "veg": true,
+          "cat": "Desserts",
+          "rating": "4.0",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d19",
+          "restId": "r4",
+          "name": "Hakka Noodles",
+          "price": 169,
+          "emoji": "🍜",
+          "veg": true,
+          "cat": "Chinese",
+          "rating": "4.7",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d20",
+          "restId": "r4",
+          "name": "Chilli Chicken",
+          "price": 229,
+          "emoji": "🌶️",
+          "veg": false,
+          "cat": "Chinese",
+          "rating": "4.5",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d21",
+          "restId": "r4",
+          "name": "Steamed Momos (8 pc)",
+          "price": 129,
+          "emoji": "🥟",
+          "veg": true,
+          "cat": "Chinese",
+          "rating": "4.3",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d22",
+          "restId": "r4",
+          "name": "Cold Coffee",
+          "price": 129,
+          "emoji": "🧋",
+          "veg": true,
+          "cat": "Beverages",
+          "rating": "4.1",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d23",
+          "restId": "r4",
+          "name": "Masala Chai",
+          "price": 49,
+          "emoji": "☕",
+          "veg": true,
+          "cat": "Beverages",
+          "rating": "4.8",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d24",
+          "restId": "r4",
+          "name": "Fresh Lime Soda",
+          "price": 69,
+          "emoji": "🍋",
+          "veg": true,
+          "cat": "Beverages",
+          "rating": "4.6",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d25",
+          "restId": "r5",
+          "name": "Masala Dosa",
+          "price": 119,
+          "emoji": "🥞",
+          "veg": true,
+          "cat": "South Indian",
+          "rating": "4.4",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d26",
+          "restId": "r5",
+          "name": "Idli Sambar (4 pc)",
+          "price": 79,
+          "emoji": "🍥",
+          "veg": true,
+          "cat": "South Indian",
+          "rating": "4.2",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d27",
+          "restId": "r5",
+          "name": "Medu Vada",
+          "price": 89,
+          "emoji": "🍩",
+          "veg": true,
+          "cat": "South Indian",
+          "rating": "4.0",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d28",
+          "restId": "r5",
+          "name": "Cold Coffee",
+          "price": 129,
+          "emoji": "🧋",
+          "veg": true,
+          "cat": "Beverages",
+          "rating": "4.7",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d29",
+          "restId": "r5",
+          "name": "Masala Chai",
+          "price": 49,
+          "emoji": "☕",
+          "veg": true,
+          "cat": "Beverages",
+          "rating": "4.5",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d30",
+          "restId": "r5",
+          "name": "Fresh Lime Soda",
+          "price": 69,
+          "emoji": "🍋",
+          "veg": true,
+          "cat": "Beverages",
+          "rating": "4.3",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d31",
+          "restId": "r6",
+          "name": "Hakka Noodles",
+          "price": 169,
+          "emoji": "🍜",
+          "veg": true,
+          "cat": "Chinese",
+          "rating": "4.1",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d32",
+          "restId": "r6",
+          "name": "Chilli Chicken",
+          "price": 229,
+          "emoji": "🌶️",
+          "veg": false,
+          "cat": "Chinese",
+          "rating": "4.8",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d33",
+          "restId": "r6",
+          "name": "Steamed Momos (8 pc)",
+          "price": 129,
+          "emoji": "🥟",
+          "veg": true,
+          "cat": "Chinese",
+          "rating": "4.6",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d34",
+          "restId": "r6",
+          "name": "Quinoa Salad Bowl",
+          "price": 219,
+          "emoji": "🥗",
+          "veg": true,
+          "cat": "Healthy",
+          "rating": "4.4",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d35",
+          "restId": "r6",
+          "name": "Grilled Chicken Bowl",
+          "price": 259,
+          "emoji": "🥙",
+          "veg": false,
+          "cat": "Healthy",
+          "rating": "4.2",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d36",
+          "restId": "r6",
+          "name": "Fruit Bowl",
+          "price": 149,
+          "emoji": "🍎",
+          "veg": true,
+          "cat": "Healthy",
+          "rating": "4.0",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d37",
+          "restId": "r7",
+          "name": "Butter Chicken",
+          "price": 299,
+          "emoji": "🍗",
+          "veg": false,
+          "cat": "North Indian",
+          "rating": "4.7",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d38",
+          "restId": "r7",
+          "name": "Paneer Butter Masala",
+          "price": 249,
+          "emoji": "🧀",
+          "veg": true,
+          "cat": "North Indian",
+          "rating": "4.5",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d39",
+          "restId": "r7",
+          "name": "Dal Makhani",
+          "price": 199,
+          "emoji": "🍲",
+          "veg": true,
+          "cat": "North Indian",
+          "rating": "4.3",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d40",
+          "restId": "r7",
+          "name": "Chicken Biryani",
+          "price": 249,
+          "emoji": "🍗",
+          "veg": false,
+          "cat": "Biryani",
+          "rating": "4.1",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d41",
+          "restId": "r7",
+          "name": "Mutton Biryani",
+          "price": 349,
+          "emoji": "🍖",
+          "veg": false,
+          "cat": "Biryani",
+          "rating": "4.8",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d42",
+          "restId": "r7",
+          "name": "Veg Biryani",
+          "price": 179,
+          "emoji": "🍚",
+          "veg": true,
+          "cat": "Biryani",
+          "rating": "4.6",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d43",
+          "restId": "r8",
+          "name": "Quinoa Salad Bowl",
+          "price": 219,
+          "emoji": "🥗",
+          "veg": true,
+          "cat": "Healthy",
+          "rating": "4.4",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d44",
+          "restId": "r8",
+          "name": "Grilled Chicken Bowl",
+          "price": 259,
+          "emoji": "🥙",
+          "veg": false,
+          "cat": "Healthy",
+          "rating": "4.2",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d45",
+          "restId": "r8",
+          "name": "Fruit Bowl",
+          "price": 149,
+          "emoji": "🍎",
+          "veg": true,
+          "cat": "Healthy",
+          "rating": "4.0",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d46",
+          "restId": "r8",
+          "name": "Cold Coffee",
+          "price": 129,
+          "emoji": "🧋",
+          "veg": true,
+          "cat": "Beverages",
+          "rating": "4.7",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d47",
+          "restId": "r8",
+          "name": "Masala Chai",
+          "price": 49,
+          "emoji": "☕",
+          "veg": true,
+          "cat": "Beverages",
+          "rating": "4.5",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d48",
+          "restId": "r8",
+          "name": "Fresh Lime Soda",
+          "price": 69,
+          "emoji": "🍋",
+          "veg": true,
+          "cat": "Beverages",
+          "rating": "4.3",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d49",
+          "restId": "r9",
+          "name": "Choco Lava Cake",
+          "price": 109,
+          "emoji": "🍫",
+          "veg": true,
+          "cat": "Desserts",
+          "rating": "4.1",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d50",
+          "restId": "r9",
+          "name": "Gulab Jamun (4 pc)",
+          "price": 99,
+          "emoji": "🍮",
+          "veg": true,
+          "cat": "Desserts",
+          "rating": "4.8",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d51",
+          "restId": "r9",
+          "name": "Cheesecake Slice",
+          "price": 179,
+          "emoji": "🍰",
+          "veg": true,
+          "cat": "Desserts",
+          "rating": "4.6",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d52",
+          "restId": "r9",
+          "name": "Cold Coffee",
+          "price": 129,
+          "emoji": "🧋",
+          "veg": true,
+          "cat": "Beverages",
+          "rating": "4.4",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d53",
+          "restId": "r9",
+          "name": "Masala Chai",
+          "price": 49,
+          "emoji": "☕",
+          "veg": true,
+          "cat": "Beverages",
+          "rating": "4.2",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        },
+        {
+          "id": "d54",
+          "restId": "r9",
+          "name": "Fresh Lime Soda",
+          "price": 69,
+          "emoji": "🍋",
+          "veg": true,
+          "cat": "Beverages",
+          "rating": "4.0",
+          "desc": "Freshly prepared, packed hot and delivered fast."
+        }
+      ],
+      "coupons": [
+        {
+          "code": "WELCOME50",
+          "off": 50,
+          "min": 199
+        },
+        {
+          "code": "FREEDEL",
+          "off": 30,
+          "min": 299
+        },
+        {
+          "code": "FOOD100",
+          "off": 100,
+          "min": 499
+        }
+      ],
+      "orders": [
+        {
+          "id": "ORDmy3bwrbi580",
+          "at": "26/12/2026, 12:03:32 am",
+          "name": "sk arju",
+          "phone": "8927008459",
+          "addr": "chhatraganj",
+          "pay": "Cash on Delivery",
+          "items": [
+            {
+              "name": "Masala Chai",
+              "q": 1,
+              "price": 49
+            }
+          ],
+          "total": 81,
+          "status": "Placed",
+          "rider": "",
+          "rating": 5
+        }
+      ],
+      "riders": [
+        {
+          "id": "Rmy3c37tt396",
+          "name": "Sk Arju",
+          "phone": "8927008459",
+          "vehicle": "Bike",
+          "city": "banglore",
+          "status": "Approved"
+        }
+      ],
+      "partners": [
+        {
+          "id": "Pmy3c59q3169",
+          "name": "box8",
+          "owner": "sk arju",
+          "phone": "8927008459",
+          "cuisine": "lemonade",
+          "city": "banglore",
+          "status": "Approved"
+        }
+      ],
+      "cart": {},
+      "favs": [],
+      "addresses": [
+        "chhatraganj"
+      ],
+      "customer": {
+        "name": "sk arju",
+        "phone": "8927008459"
+      }
+    },
+    "next": {
+      "settings": {
+        "name": "FoodKart"
+      }
+    },
+    "reason": "verification",
+    "ip": "::1"
+  }
+]
